@@ -3,7 +3,7 @@ import os
 # ==========================================
 # BOT & MONGODB CONFIGURATION
 # ==========================================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8609164273:AAFqh3grVEqu6Zv5BJhLALctg7cTFS-bBOE")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8609164273:AAFHMguCfZrqAxMenjWJX8IWmMGujYxuVjM")
 BOT_USERNAME = os.getenv("BOT_USERNAME", "@NICKYMEMBOT")
 ADMINS = [a for a in ["7802809841", ""] if a]
 
